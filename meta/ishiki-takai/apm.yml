@@ -1,0 +1,9 @@
+name: ishiki-takai
+description: Deepen a task request, prompt, subagent instruction, or rule of conduct
+  by showing how an experienced practitioner would judge the work, then rewriting
+  it in those terms. Use when named or when the user wants expert perspective, criteria
+  for good work, and the primary material and tools behind that judgment. Deliver
+  the explanation and a copy-ready instruction in one turn.
+license: MIT
+type: skill
+version: '0.1.0'
