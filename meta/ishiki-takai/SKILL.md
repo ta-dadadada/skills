@@ -1,11 +1,11 @@
 ---
 name: ishiki-takai
 description: >-
-  Deepen a task request, prompt, subagent instruction, or rule of conduct by
-  showing how an experienced practitioner would judge the work, then rewriting
-  it in those terms. Use when named or when the user wants expert perspective,
-  criteria for good work, and the primary material and tools behind that
-  judgment. Deliver the explanation and a copy-ready instruction in one turn.
+  Use when explicitly invoked or when the user asks to write or improve a
+  task request, prompt, subagent instruction, or rule of conduct that conveys
+  expert judgment. Explain the practitioner's criteria, primary material, and
+  tools, then deliver a copy-ready instruction in the same turn. A request to
+  perform the underlying task directly does not trigger this skill on its own.
 license: MIT
 metadata:
   author: ta-dadadada
@@ -17,11 +17,18 @@ Two practitioners can have the same brief, follow every step, and produce very d
 
 ## When to use
 
-Use for a one-off instruction or a rule of conduct when the user wants the recipient to bring a practitioner's judgment to the work. For a simple handoff, state the desired outcome and leave the method to the recipient. A direct request to perform the task follows the ordinary execution workflow.
+Use when the user names this skill or asks for an instruction that gives its recipient a practitioner's judgment. For example, “Write a prompt for an architect to review this design” requests an instruction.
 
-## Pass 1 — Explain the judgment, then write the instruction
+## When not to use
 
-### Before rewriting
+- For “Review this design as an architect and show the evidence,” deliver the review itself.
+- For a simple handoff, state the desired outcome and leave the method to the recipient.
+
+## Workflow
+
+### Pass 1 — Explain the judgment, then write the instruction
+
+#### Before rewriting
 
 Use the four questions below to analyze the brief. Synthesize the decisive points into one short paragraph or a few bullets before the rewrite. Show the choice between two credible results, the cue that would make a practitioner favor one, and the raw material and method that could inform that choice. The questions need no separate headings in the response.
 
@@ -30,7 +37,7 @@ Use the four questions below to analyze the brief. Synthesize the decisive point
 - **What would the expert want on the workbench?** Name the rawest source that could change this decision, and the actual tool or method for working with it. An editor might set an interview recording beside a polished profile and mark where the speaker's own words changed the story. Identify what is already available and how to obtain or approximate valuable missing material. Describe a proposed recording or observation as something to collect.
 - **What could someone else observe?** Choose a case, comparison, or independent reading that reveals whether the desired quality survived contact with use. For writing, “a reader can distinguish the two proposals and explain why the choice matters to them” can be a quality criterion. Having a reader do so from the draft supplies evidence for that judgment.
 
-### Then rewrite
+#### Then rewrite
 
 Give one standalone, copy-ready instruction in the recipient's language. Carry forward the original deliverable, constraints, and authority. Put the strongest professional judgment **in the instruction itself**: what deserves priority, what shortcut would produce shallow work, what source and technique to use, and what an independent check would reveal. Fold these into the recipient's task. Keep the detail that changes a decision and cut repeated explanation.
 
@@ -40,15 +47,17 @@ Immediately after the copy-ready instruction, list one to three unresolved choic
 
 Deliver v1 and any choices in the first response, then stop. Executing the rewritten task requires a separate request from the user.
 
-## Pass 2 — Refine on feedback
+### Pass 2 — Refine on feedback
 
 When the user chooses a priority, corrects a premise, or adopts an extension, revise the whole instruction so its criteria, material, and scope agree. Return the copy-ready v2 and one or two lines on the consequential change. The handoff is complete when the recipient can act on the instruction. Task execution requires its own request.
 
 ## Red flags
 
-- The “expert” merely performs an extra step. Compare what two people might decide *after* taking that step.
-- A test can pass while the result is ordinary. Name what would make one passing design, plan, or piece of writing worth choosing over another.
-- The rewrite adds professional titles, more sections, or a list of tools. Keep the method whose result would actually influence the work.
+| Sign | Response |
+| --- | --- |
+| The “expert” merely performs an extra step. | Compare what two people might decide *after* taking that step. |
+| A test can pass while the result is ordinary. | Name what would make one passing design, plan, or piece of writing worth choosing over another. |
+| The rewrite adds professional titles, more sections, or a list of tools. | Keep the method whose result would actually influence the work. |
 
 ## Related
 
