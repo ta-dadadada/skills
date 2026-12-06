@@ -1,0 +1,9 @@
+name: ishiki-takai
+description: Use when explicitly invoked or when the user asks to write or improve
+  a task request, prompt, subagent instruction, or rule of conduct that conveys expert
+  judgment. Explain the practitioner's criteria, primary material, and tools, then
+  deliver a copy-ready instruction in the same turn. A request to perform the underlying
+  task directly does not trigger this skill on its own.
+license: MIT
+type: skill
+version: '0.1.0'
